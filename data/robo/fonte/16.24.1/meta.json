@@ -1,0 +1,19 @@
+{
+ "patch": "16.24.1",
+ "lido_em": "2026-12-09T00:08:05Z",
+ "wiki": {
+  "pagina": "Module:ItemData/data",
+  "revid": 4100547,
+  "revisao_de": "2026-12-08T20:36:19Z",
+  "sha256": "28add36c7a16f5c212e5c7665fbff4372ec7409dae9129298d8b402fc6f8ba6b",
+  "itens": 334
+ },
+ "ddragon": {
+  "versao": "16.24.1",
+  "itens": 863
+ },
+ "avisos_do_leitor": [
+  "chave repetida 'nickname' na linha 3626 (vale a última, como no Lua)"
+ ],
+ "primeira_foto": "2026-12-09T00:08:05Z"
+}
