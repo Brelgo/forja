@@ -1,11 +1,11 @@
 # Robô de patch — fonte × catálogo, patch 16.24.1
 
-Gerado por `data/robo/ler_fonte.py` em 2026-12-09T00:08:05Z. **Só leitura**: nada do catálogo foi tocado.
+Gerado por `data/robo/ler_fonte.py` em 2026-12-10T04:12:49Z. **Só leitura**: nada do catálogo foi tocado.
 
 | Fonte | O que foi lido |
 |---|---|
 | Data Dragon | patch do dia **16.24.1** · `item.json` pt_BR com 863 itens |
-| Wiki `Module:ItemData/data` | revisão 4100547 de 2026-12-08T20:36:19Z · 334 itens lidos (334 entradas contadas por fora) |
+| Wiki `Module:ItemData/data` | revisão 4100584 de 2026-12-09T00:53:14Z · 334 itens lidos (334 entradas contadas por fora) |
 | Catálogo | `data/catalog.js`, patch 16.23.1 · 225 itens |
 
 **3 diferenças a conferir.** 225 itens do catálogo casados com a wiki (0 sem par); 3 em que a wiki diverge e o catálogo segue o Data Dragon.

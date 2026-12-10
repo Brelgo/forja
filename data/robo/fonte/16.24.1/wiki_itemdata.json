@@ -10332,13 +10332,13 @@
   "caption": "\"Ssssslash!\"",
   "effects": {
    "act": {
-    "description": "Your next basic attack [[on-hit]] within 10 seconds modifies and empowers ''Ultra Cleave'' to deal {{as|160% AD}} {{as|physical damage}} to enemies within a {{tip|cr|icononly = true}} 450 radius {{tt|in front of you|100 unit offset in the caster's facing direction}} and {{as|6% '''maximum''' health}} {{as|'''bonus''' physical damage}} to the attack target and {{as|10% '''maximum''' health}} {{as|physical damage}} to other enemies in a cone in the direction of the attack target (10 second cooldown, starts after using the empowered attack).",
+    "description": "Your next basic attack [[on-hit]] within 10 seconds modifies and empowers ''Ultra Cleave'' to deal {{as|160% AD}} {{as|physical damage}} to enemies within a {{tip|cr|icononly = true}} 450 radius {{tt|in front of you|100 unit offset in the caster's facing direction}} and {{as|4% '''maximum''' health}} {{as|'''bonus''' physical damage}} to the attack target and {{as|7% '''maximum''' health}} {{as|physical damage}} to other enemies in a cone in the direction of the attack target (10 second cooldown, starts after using the empowered attack).",
     "description2": "''Ultra Hydra'' [[Basic attack#Resets|resets]] the user's [[basic attack]] timer.",
     "name": "Ultra Hydra",
     "unique": true
    },
    "pass": {
-    "description": "Basic attacks [[on-hit]] deal {{as|80% AD}} {{as|(+ 2% '''maximum''' health)}} {{as|physical damage}} to other enemies in a {{tip|cr|icononly = true}} 350 radius centered around the target. This damage benefits from {{as|{{sti|life steal}}}} at 100% effectiveness.",
+    "description": "Basic attacks [[on-hit]] deal {{as|60% AD}} {{as|(+ 2% '''maximum''' health)}} {{as|physical damage}} to other enemies in a {{tip|cr|icononly = true}} 350 radius centered around the target. This damage benefits from {{as|{{sti|life steal}}}} at 100% effectiveness.",
     "name": "Ultra Cleave",
     "unique": true
    }
