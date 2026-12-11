@@ -9798,7 +9798,7 @@
   "buy": 3000,
   "effects": {
    "pass": {
-    "description": "Basic attacks deal {{as|30|magic damage}} {{as|(+10% '''bonus''' AD)}} {{as|(+ 10% AP)}} {{as|'''bonus''' magic damage}} [[on-hit]].",
+    "description": "Basic attacks deal {{as|30|magic damage}} {{as|(+ 10% '''bonus''' AD)}} {{as|(+ 10% AP)}} {{as|'''bonus''' magic damage}} [[on-hit]].",
     "name": "Shadow",
     "unique": true
    },
