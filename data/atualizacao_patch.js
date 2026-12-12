@@ -3,7 +3,7 @@
 window.ATUALIZACAO_PATCH = {
  "de": "16.23.1",
  "para": "16.24.1",
- "gerado": "2026-12-10T04:12:49Z",
+ "gerado": "2026-12-12T06:35:07Z",
  "catalogo": {
   "patch": "16.23.1",
   "sha256": "f4b8456559561fc7cb1925e9511c59f307c0cf91b013d9a2f65b798db98d4c19"
@@ -11,7 +11,7 @@ window.ATUALIZACAO_PATCH = {
  "fonte": {
   "wiki": {
    "de": 4095269,
-   "para": 4100584
+   "para": 4100982
   },
   "ddragon": {
    "de": "16.23.1",
@@ -85,6 +85,15 @@ window.ATUALIZACAO_PATCH = {
    }
   }
  },
- "aConferir": [],
+ "aConferir": [
+  {
+   "slug": "terminus",
+   "item": "Terminus",
+   "campo": "efeito Shadow",
+   "porque": "mudou na wiki: o texto",
+   "antes": "Basic attacks deal {{as|30|magic damage}} {{as|(+10% '''bonus''' AD)}} {{as|(+ 10% AP)}} {{as|'''bonus''' magic damage}} [[on-hit]].",
+   "depois": "Basic attacks deal {{as|30|magic damage}} {{as|(+ 10% '''bonus''' AD)}} {{as|(+ 10% AP)}} {{as|'''bonus''' magic damage}} [[on-hit]]."
+  }
+ ],
  "novos": []
 };
