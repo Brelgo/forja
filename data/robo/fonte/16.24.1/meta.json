@@ -1,11 +1,11 @@
 {
  "patch": "16.24.1",
- "lido_em": "2026-12-13T05:14:47Z",
+ "lido_em": "2026-12-14T04:25:24Z",
  "wiki": {
   "pagina": "Module:ItemData/data",
-  "revid": 4101188,
-  "revisao_de": "2026-12-13T02:53:47Z",
-  "sha256": "7801b46599bfdd77dcb8eb4a2f2de992db89463f7c6b1215d2f05c40f9005d28",
+  "revid": 4101433,
+  "revisao_de": "2026-12-13T22:39:43Z",
+  "sha256": "d7aa501283ee92547e04bb269bfb413b38fd8920d62ece24f6175cf52b0dd5ee",
   "itens": 334
  },
  "ddragon": {

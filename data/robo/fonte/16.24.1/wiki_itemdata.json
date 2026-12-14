@@ -1030,7 +1030,7 @@
   "buy": 3400,
   "effects": {
    "pass": {
-    "description": "Convert the {{tip|healing}} received from {{sti|life steal}} in excess of {{as|'''maximum''' health}} into a {{tip|shield}} for up to {{pp|165 + (315-165)/10*(x-1)|1;9 to 20 by 1|formula=165 base, then +15 per level starting from level 9.}}, which lasts until destroyed.",
+    "description": "Convert the {{tip|healing}} received from {{sti|life steal}} in excess of {{as|'''maximum''' health}} into a {{tip|shield}} for up to {{pplevel|165 to 315|1;9 to 18 by 1|formula=165 base, then +15 per level starting from level 9.}}, which lasts until destroyed.",
     "name": "Ichorshield",
     "unique": true
    }
@@ -5478,7 +5478,7 @@
   "buy": 3000,
   "effects": {
    "pass": {
-    "description": "Basic attacks {{rd|[[on-hit]]|[[on-attack]]}} grant a stack for 4 seconds, up to 2 stacks. At 2 stacks, the next basic attack consumes all stacks to deal {{as|{{rd|150 + 5*(x-1) for 13|0.8*(150 + 5*(x-1)) for 13|levels=1;9 to 20|pp=true}} '''bonus''' physical damage|physical damage}} on-hit, increased by {{pp|0 to 75 by 5|0 to 100|key=%|color=health|type=target's '''missing''' health|key1=%}}, for up to {{as|{{rd|1.75*(150 + 5*(x-1)) for 13|0.8*1.75*(150 + 5*(x-1)) for 13|levels=1;9 to 20|pp=true}} '''bonus''' physical damage|physical damage}}.",
+    "description": "Basic attacks {{rd|[[on-hit]]|[[on-attack]]}} grant a stack for 4 seconds, up to 2 stacks. At 2 stacks, the next basic attack consumes all stacks to deal {{as|{{rd|150 + 5*(x-1)|0.8*(150 + 5*(x-1))|levels=1;9 to 18 by 1|pp=level}} '''bonus''' physical damage|physical damage}} on-hit, increased by {{pp|0 to 75 by 5|0 to 100|key=%|color=health|type=target's '''missing''' health|key1=%}}, for up to {{as|{{rd|1.75*(150 + 5*(x-1))|0.8*1.75*(150 + 5*(x-1))|levels=1;9 to 18 by 1|pp=level}} '''bonus''' physical damage|physical damage}}.",
     "description2": "''Abilities that do not trigger on-attack effects, will always grant stacks on-hit.''",
     "name": "Bring It Down",
     "unique": true
@@ -9202,7 +9202,7 @@
     "unique": true
    },
    "pass3": {
-    "description": "When fully {{tip|Energized}}, your next basic attack on-hit is empowered to form chain lightning, dealing {{as|60 '''bonus''' magic damage}}, increased to {{as|90|magic damage}} against non-champions. This bounces to the closest target within 500 units, repeating from the new target to strike up to {{pp|4 to 8 by 1|1;6;10;14;20}} targets, dealing the same damage and applying {{tip|on-hit}} effects to secondary targets hit.",
+    "description": "When fully {{tip|Energized}}, your next basic attack on-hit is empowered to form chain lightning, dealing {{as|60 '''bonus''' magic damage}}, increased to {{as|90|magic damage}} against non-champions. This bounces to the closest target within 500 units, repeating from the new target to strike up to {{pp|4; then+x|1;6;10;14;20|displaymaxlevel=default}} targets, dealing the same damage and applying {{tip|on-hit}} effects to secondary targets hit.",
     "name": "Electrospark",
     "unique": true
    }
